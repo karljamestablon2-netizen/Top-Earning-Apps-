@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Earning Apps</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<h1>My Recommended Earning Apps</h1>
+<p>Join these apps and start earning online</p>
+</header>
+
+<!-- SEARCH & CATEGORY FILTERS -->
+<div class="search-container">
+    <input type="text" id="searchInput" placeholder="Search earning apps...">
+    <ul id="suggestions" class="suggestions-list"></ul>
+    <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="passive earning">🛋️ Passive Earning</button>
+        <button class="filter-btn" data-filter="task & rewards">💰 Tasks & Rewards</button>
+        <button class="filter-btn" data-filter="betting">🎲 Betting</button>
+    </div>
+</div>
+
+<!-- TOP RECOMMENDED APPS -->
+<section class="top-recommended">
+    <h2>Top Recommended Apps</h2>
+    <div class="top-apps">
+        <div class="top-app" data-target="app2">FunTv</div>
+        <div class="top-app" data-target="app1">DeskLucky</div>
+        <div class="top-app" data-target="app3">JiLi86</div>
+        <div class="top-app" data-target="app4">EasyEarn</div>
+    </div>
+</section>
+
+<!-- APP 1 -->
+<section id="app1" class="app app-item" data-category="betting" data-keywords="cash rewards task earn money invite">
+<div class="app-info">
+<img src="images/app1-icon.png" class="icon" alt="777ZK app icon">
+<h2>DeskLucky</h2>
+<p>Earn money by completing simple tasks and inviting friends.</p>
+<a href="YOUR_INVITE_LINK" class="btn locked-btn" id="joinBtn">Coming Soon</a>
+</div>
+<div class="screenshots">
+<img src="images/app1-1.jpg" alt="Screenshot 1">
+<img src="images/app1-2.jpg" alt="Screenshot 2">
+<img src="images/app1-3.jpg" alt="Screenshot 3">
+</div>
+</section>
+
+<!-- APP 2 -->
+<section id="app2" class="app app-item" data-category="passive earning" data-keywords="survey cash reward earnings ads">
+<div class="app-info">
+<img src="images/app2-icon.png" class="icon" alt="FunTv app icon">
+<h2>FunTv</h2>
+<p>Earn real money by watching K-Drama videos and completing simple tasks. The more you watch, the more rewards you can collect.</p>
+<a href="https://sp.funtv.ai/share?lang=en&channel_id=13639&r_id=13639" class="btn">Join Now</a>
+</div>
+<div class="screenshots">
+<img src="images/app2-1.jpg" alt="Screenshot 1">
+<img src="images/app2-2.jpg" alt="Screenshot 2">
+<img src="images/app2-3.jpg" alt="Screenshot 3">
+</div>
+</section>
+
+<!-- APP 3 - FIXED CATEGORY -->
+<section id="app3" class="app app-item" data-category="betting" data-keywords="invite bonus commission earn friends">
+<div class="app-info">
+<img src="images/app3-icon.png" class="icon" alt="JiLi86 app icon">
+<h2>Jili86</h2>
+<p>Earn commissions by inviting your friends.</p>
+<a href="https://Jili8609.com/?pid=1670858659" class="btn">Join Now</a>
+</div>
+<div class="screenshots">
+<img src="images/app3-1.jpg" alt="Screenshot 1">
+<img src="images/app3-2.jpg" alt="Screenshot 2">
+<img src="images/app3-3.jpg" alt="Screenshot 3">
+</div>
+</section>
+
+<!-- APP 4 -->
+<section id="app4" class="app app-item" data-category="task & rewards" data-keywords="survey cash reward earnings ads">
+<div class="app-info">
+<img src="images/app4-icon.png" class="icon" alt="EasyEarn app icon">
+<h2>EasyEarn</h2>
+<p>Answer surveys and watch ads to earn rewards.</p>
+<a href="https://hup.lipbx.top/share_user_jump?proxy_num=80315136&area=8&token=1f53994f3eb3ab4c1c3521106253f7f2&channel=OfferEarn" class="btn">Join Now</a>
+</div>
+<div class="screenshots">
+<img src="images/app4-1.jpg" alt="Screenshot 1">
+<img src="images/app4-2.jpg" alt="Screenshot 2">
+<img src="images/app4-3.jpg" alt="Screenshot 3">
+</div>
+</section>
+
+<!-- IMAGE VIEWER -->
+<div id="imageViewer" class="image-viewer">
+<span class="close-viewer">&times;</span>
+<img id="viewerImg" alt="Image viewer">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
